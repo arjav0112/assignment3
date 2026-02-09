@@ -60,7 +60,7 @@ Run only **COMPLETE_PIPELINE.ipynb** - contains 50 real Indian fintech startups 
 
 | Notebook | What It Does |
 |----------|--------------|
-| `01_company_discovery` | Generates startup records, web scraping templates |
+| `01_real_startup_data` | Generates startup records, web scraping templates |
 | `02_filtering_classification` | Domain classification using keywords, filters to Fintech |
 | `03_company_enrichment` | Email finder, founder background generation |
 | `04_message_generation` | Personalized Email (80-120 words) + WhatsApp (25-40 words) |
