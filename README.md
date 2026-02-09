@@ -42,7 +42,7 @@ Run notebooks in order:
 jupyter notebook
 ```
 
-1. **01_company_discovery.ipynb** → Generates 55 startups → `data/01_raw_startups.csv`
+1. **01_real_startup_data.ipynb** → Generates 55 startups → `data/01_raw_startups.csv`
 2. **02_filtering_classification.ipynb** → Classifies & filters to Fintech → `data/02_filtered_fintech.csv`
 3. **03_company_enrichment.ipynb** → Adds emails, backgrounds → `data/03_enriched_startups.csv`
 4. **04_message_generation.ipynb** → Creates personalized messages → `data/04_with_messages.csv`
